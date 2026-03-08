@@ -1,0 +1,10 @@
+{
+  "id": "naidis",
+  "name": "Naidis",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Unified PKM Workstation with YouTube, Web Clip, RSS, PDF, and AI Chat.",
+  "author": "Naidis",
+  "authorUrl": "https://naidis.dev",
+  "isDesktopOnly": true
+}
